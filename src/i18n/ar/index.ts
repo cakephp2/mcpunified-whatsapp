@@ -1,0 +1,21 @@
+// Arabic. One file per screen, merged here (the same sentence has the same translation in every file).
+import type { Dict } from "../index";
+import { agentRules } from "./AgentRules";
+import { aiAgent } from "./AiAgent";
+import { alerts } from "./Alerts";
+import { audience } from "./Audience";
+import { automationEditor } from "./AutomationEditor";
+import { campaigns } from "./Campaigns";
+import { contactPanel } from "./ContactPanel";
+import { limits } from "./Limits";
+import { results } from "./Results";
+import { rules } from "./Rules";
+import { stepUp } from "./StepUp";
+import { templateForm } from "./TemplateForm";
+import { templates } from "./Templates";
+import { voiceHeader } from "./VoiceHeader";
+import { welcome } from "./Welcome";
+import { whatsAppAdmin } from "./WhatsAppAdmin";
+import { kit } from "./kit";
+import { ui } from "./ui";
+export const ar: Dict = { ...agentRules, ...aiAgent, ...alerts, ...audience, ...automationEditor, ...campaigns, ...contactPanel, ...limits, ...results, ...rules, ...stepUp, ...templateForm, ...templates, ...voiceHeader, ...welcome, ...whatsAppAdmin, ...kit, ...ui };

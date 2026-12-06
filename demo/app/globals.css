@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import "../../src/ui/wa.css";
+@import "@fontsource-variable/inter";
+
+html, body { height: 100%; margin: 0; background: #f0f2f5; }

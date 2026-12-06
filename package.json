@@ -1,0 +1,92 @@
+{
+  "name": "mcpunified-whatsapp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A complete WhatsApp Business admin for React/Next.js: chats, templates, AI agents per country, campaigns, automations, with Meta's rules built in.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./core": "./src/core/index.ts",
+    "./ui": "./src/ui/index.ts",
+    "./i18n": "./src/i18n/index.ts",
+    "./server": "./src/server/index.ts",
+    "./styles.css": "./dist/styles.css",
+    "./schema.sql": "./schema/schema.sql",
+    "./tailwind.css": "./src/ui/wa.css"
+  },
+  "files": [
+    "src",
+    "schema",
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p .",
+    "test": "node --test --experimental-strip-types \"src/core/**/*.test.ts\" && tsx --test test/*.test.mts",
+    "build:css": "tailwindcss -i ./src/ui/styles.src.css -o ./dist/styles.css --minify",
+    "scan": "node scripts/scan.mjs",
+    "demo": "npm run dev -w demo",
+    "test:core": "node --test --experimental-strip-types \"src/core/**/*.test.ts\"",
+    "build:demo": "npm run build -w demo"
+  },
+  "peerDependencies": {
+    "@anthropic-ai/sdk": ">=0.30",
+    "lucide-react": ">=0.400",
+    "next": ">=15",
+    "pg": ">=8",
+    "react": ">=19",
+    "react-dom": ">=19",
+    "sharp": ">=0.33",
+    "web-push": ">=3"
+  },
+  "peerDependenciesMeta": {
+    "@anthropic-ai/sdk": {
+      "optional": true
+    },
+    "next": {
+      "optional": true
+    },
+    "pg": {
+      "optional": true
+    },
+    "sharp": {
+      "optional": true
+    },
+    "web-push": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "libphonenumber-js": "^1.11.0",
+    "motion": "^12.0.0",
+    "tailwind-merge": "^3.0.0"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.3.0",
+    "@tailwindcss/cli": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.11.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/web-push": "^3.6.4",
+    "lucide-react": "^1.0.0",
+    "next": "^16.0.0",
+    "pg": "^8.13.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sharp": "^0.34.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.9.0",
+    "web-push": "^3.6.7",
+    "tsx": "^4.19.0",
+    "@electric-sql/pglite": "^0.2.0"
+  },
+  "workspaces": [
+    "demo"
+  ]
+}

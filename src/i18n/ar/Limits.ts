@@ -1,0 +1,112 @@
+// Arabic for ui/Limits.tsx (the number's health, the pause switch, pace, caps, sending hours, Meta's prices, what is never off).
+import type { Dict } from "../index";
+
+export const limits: Dict = {
+  "Limits": "الحدود",
+  "What keeps the number in good standing with WhatsApp": "ما يحافظ على سمعة الرقم الجيدة لدى واتساب",
+  "Unsaved changes": "تغييرات غير محفوظة",
+  "Discard": "تجاهل",
+  "Save": "حفظ",
+  "Cancel": "إلغاء",
+  "Limits saved": "تم حفظ الحدود",
+  "A price is a number of dollars, like 0.05.": "السعر رقم بالدولار، مثل 0.05.",
+
+  // What a refusal means
+  "WhatsApp can't charge the business account: no valid payment method, a failed payment or an unpaid balance. It is fixed in Meta Business Suite › Billing & payments › the WhatsApp Business account. Until then every template fails, the welcome and automatic notices too.": "واتساب لا يستطيع تحصيل الرسوم من حساب الأعمال: لا توجد وسيلة دفع صالحة، أو فشلت عملية دفع، أو هناك رصيد غير مسدَّد. يُحلّ ذلك من Meta Business Suite › الفوترة والمدفوعات › حساب واتساب للأعمال. وإلى ذلك الحين يفشل كل قالب، ومعه الترحيب والإشعارات التلقائية.",
+  "WhatsApp is slowing the number down after too many blocked or reported messages. Stop every send and wait: it lifts by itself when the quality recovers.": "واتساب يبطّئ الرقم بعد كثرة الرسائل المحظورة أو المبلَّغ عنها. أوقف كل إرسال وانتظر: يُرفع التقييد تلقائيًا عندما تتحسن الجودة.",
+  "WhatsApp restricted the account. Look at Meta Business Suite › Account quality for the reason and the appeal.": "واتساب قيّد الحساب. راجع Meta Business Suite › جودة الحساب لمعرفة السبب وتقديم الاعتراض.",
+  "WhatsApp refuses the number's messages. Look at the WhatsApp Business account in Meta for the reason.": "واتساب يرفض رسائل الرقم. راجع حساب واتساب للأعمال في Meta لمعرفة السبب.",
+
+  // The number's health
+  "The number's health": "صحة الرقم",
+  "Check now": "افحص الآن",
+  "Connected": "متصل",
+  "Not connected": "غير متصل",
+  "High quality": "جودة عالية",
+  "Medium quality": "جودة متوسطة",
+  "Low quality": "جودة منخفضة",
+  "WhatsApp's own rating of the number, from how people react to its messages": "تقييم واتساب نفسه للرقم، بحسب تفاعل الناس مع رسائله",
+  "Of its last {n} messages to {contacts},": "من آخر {n} رسالة أرسلها إلى {contacts}،",
+  "{n} failed": "فشلت {n}",
+  "Checked {when}.": "آخر فحص: {when}.",
+  "WhatsApp is refusing our templates": "واتساب يرفض قوالبنا",
+  "WhatsApp is still refusing our templates": "واتساب ما زال يرفض قوالبنا",
+  "Checked: the last messages went through": "تم الفحص: الرسائل الأخيرة وصلت",
+
+  // Stop everything
+  "Stop everything": "إيقاف كل شيء",
+  "Pause every campaign and automation?": "إيقاف كل الحملات والرسائل التلقائية مؤقتًا؟",
+  "Pause everything": "إيقاف كل شيء مؤقتًا",
+  "Nothing more leaves until someone resumes here. Chats, the AI's answers, the welcome and automatic notices are not part of this switch.": "لن يُرسل أي شيء آخر حتى يستأنف أحدهم من هنا. المحادثات وردود الذكاء الاصطناعي والترحيب والإشعارات التلقائية لا يشملها هذا المفتاح.",
+  "Resume sending?": "استئناف الإرسال؟",
+  "Resume": "استئناف",
+  "Campaigns that were sending continue where they stopped, and the automations that are on start again.": "الحملات التي كانت تُرسل تكمل من حيث توقفت، والرسائل التلقائية المفعّلة تعمل من جديد.",
+  "Everything is paused": "تم إيقاف كل شيء مؤقتًا",
+  "Sending resumed": "تم استئناف الإرسال",
+  "Paused by {brand} {when}": "أوقفه {brand} مؤقتًا {when}",
+  "Paused {when}": "متوقف مؤقتًا منذ {when}",
+  "No campaign or automation message leaves.": "لا تُرسل أي رسالة حملة أو رسالة تلقائية.",
+  "Resume sending": "استئناف الإرسال",
+  "One switch for every campaign and automation. {brand} also pulls it by itself when WhatsApp reports a problem on the account or the number's quality drops.": "مفتاح واحد لكل الحملات والرسائل التلقائية. ويفعّله {brand} تلقائيًا أيضًا عندما يبلّغ واتساب عن مشكلة في الحساب أو تنخفض جودة الرقم.",
+
+  // Pace
+  "Pace": "الوتيرة",
+  "One message": "رسالة واحدة",
+  "every second": "كل ثانية",
+  "every {n} seconds": "كل {n} ثوانٍ",
+  "Slow and steady reads as a person, not a blast. The same pace for all campaigns and automations together.": "الإرسال الهادئ المنتظم يبدو كأنه من إنسان لا كإرسال جماعي. الوتيرة نفسها لكل الحملات والرسائل التلقائية معًا.",
+  "Different people a day": "أشخاص مختلفون في اليوم",
+  "WhatsApp's own messaging limit for the business (Meta Business Suite › WhatsApp Manager › Account tools › Messaging limits). New accounts start at 250; going over gets messages refused.": "حد المراسلة الذي يضعه واتساب نفسه للنشاط التجاري (Meta Business Suite › مدير واتساب › أدوات الحساب › حدود المراسلة). الحسابات الجديدة تبدأ بـ250؛ وتجاوزه يؤدي إلى رفض الرسائل.",
+  "People a day": "أشخاص في اليوم",
+  "{n} people": "{n} شخص",
+  "Another number": "رقم آخر",
+  "people": "شخص",
+
+  // For each person
+  "For each person": "لكل شخص",
+  "Our templates to one person, at most": "قوالبنا إلى الشخص الواحد، كحد أقصى",
+  "Counts every campaign and automation, plus the welcome and automatic notices. A campaign or an automation can set its own, stricter or looser.": "يشمل كل الحملات والرسائل التلقائية، إضافة إلى الترحيب والإشعارات التلقائية. يمكن لكل حملة أو رسالة تلقائية أن تضع حدّها الخاص، أشدّ أو أخفّ.",
+  "Per 24 hours": "كل 24 ساعة",
+  "/ day": "/ يوم",
+  "Per 7 days": "كل 7 أيام",
+  "/ week": "/ أسبوع",
+  "Sending hours": "ساعات الإرسال",
+  "In each person's own time zone. The default for new campaigns and automations.": "بحسب المنطقة الزمنية لكل شخص. وهي القيمة الافتراضية للحملات والرسائل التلقائية الجديدة.",
+  "From": "من",
+  "to": "إلى",
+  "To": "إلى",
+
+  // It stops by itself
+  "It stops by itself": "يتوقف تلقائيًا",
+  "A campaign or automation pauses when more than": "تتوقف الحملة أو الرسالة التلقائية مؤقتًا عندما يفشل أكثر من",
+  "Counted on its last 50 messages, once 10 have gone. WhatsApp reads a high failure rate as careless sending.": "يُحسب على آخر 50 رسالة منها، بعد إرسال 10 على الأقل. واتساب يعدّ ارتفاع نسبة الفشل إرسالًا غير مسؤول.",
+  "Failure rate": "نسبة الفشل",
+  "% fail": "% فشل",
+  "Everything pauses when WhatsApp reports a payment problem, a spam limit or a restriction on the account.": "يتوقف كل شيء مؤقتًا عندما يبلّغ واتساب عن مشكلة دفع، أو حدّ بسبب الرسائل المزعجة، أو تقييد على الحساب.",
+  "Everything pauses when the number's quality drops to medium or low.": "يتوقف كل شيء مؤقتًا عندما تنخفض جودة الرقم إلى متوسطة أو منخفضة.",
+  "A campaign pauses when WhatsApp pauses or disables its template.": "تتوقف الحملة مؤقتًا عندما يوقف واتساب قالبها أو يعطّله.",
+  "Each time the team is told, with the reason.": "وفي كل مرة يُبلَّغ الفريق مع ذكر السبب.",
+
+  // Meta's prices
+  "Meta's prices": "أسعار Meta",
+  "typed {when}": "أُدخلت {when}",
+  "Meta charges per delivered template, by the recipient's country and the category, and changes its price list a few times a year. {brand} can't read that list, so the review step estimates a campaign's cost from the US-dollar prices typed here (Meta publishes them on its WhatsApp Business pricing page).": "تحتسب Meta رسومًا على كل قالب يتم تسليمه، بحسب بلد المستلم والفئة، وتغيّر قائمة أسعارها بضع مرات في السنة. لا يستطيع {brand} قراءة تلك القائمة، لذلك تقدّر خطوة المراجعة تكلفة الحملة من الأسعار بالدولار الأمريكي المُدخلة هنا (تنشرها Meta في صفحة أسعار واتساب للأعمال).",
+  "Every other country": "كل البلدان الأخرى",
+  "Country": "البلد",
+  "Marketing price in dollars": "سعر التسويق بالدولار",
+  "Marketing": "تسويق",
+  "Utility price in dollars": "سعر الرسائل الخدمية بالدولار",
+  "Utility": "خدمي",
+  "Remove this price": "إزالة هذا السعر",
+  "No price yet: the review step says “not known”.": "لا يوجد سعر بعد: خطوة المراجعة تعرض «غير معروف».",
+  "Add a country": "إضافة بلد",
+
+  // Never switched off
+  "Never switched off": "لا تُعطَّل أبدًا",
+  "Stop means silence. A number that tapped the Stop button, wrote stop or was marked by the team gets nothing: no campaign, no automation, no test. It is checked again right before each message, with the chat's last message read live.": "التوقف يعني الصمت. الرقم الذي ضغط زر الإيقاف، أو كتب stop، أو علّمه الفريق لا يصله شيء: لا حملة، ولا رسالة تلقائية، ولا اختبار. ويُتحقق من ذلك مجددًا قبل كل رسالة مباشرة، مع قراءة آخر رسالة في المحادثة لحظيًا.",
+  "Only people with a {brand} account who gave their WhatsApp number. No imported list, ever. The team's own accounts are left out unless a campaign asks for them.": "فقط من لديهم حساب في {brand} وقدّموا رقم واتساب الخاص بهم. لا قوائم مستوردة إطلاقًا. حسابات الفريق نفسه تُستثنى ما لم تطلبها الحملة.",
+  "Every campaign starts as a draft and every automation off. Nothing leaves before an admin confirms on screen.": "كل حملة تبدأ مسودة وكل رسالة تلقائية تبدأ معطّلة. لا يُرسل شيء قبل أن يؤكد أحد المشرفين على الشاشة.",
+  "One row per person per campaign, claimed before it is sent: a restart or a double click never sends twice. A send WhatsApp didn't answer is never retried.": "سجل واحد لكل شخص في كل حملة، يُحجز قبل الإرسال: إعادة التشغيل أو النقر المزدوج لا يرسلان مرتين أبدًا. والإرسال الذي لم يُجب عنه واتساب لا يُعاد أبدًا.",
+  "Marketing templates never go to US numbers: WhatsApp doesn't deliver them there.": "القوالب التسويقية لا تُرسل أبدًا إلى الأرقام الأمريكية: واتساب لا يسلّمها هناك.",
+  "Turning an automation on only counts moments from then on. Nobody who was already past it gets a message.": "تفعيل رسالة تلقائية يحتسب الأحداث من تلك اللحظة فصاعدًا فقط. من تجاوز الحدث قبل ذلك لا تصله أي رسالة.",
+};
