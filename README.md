@@ -248,3 +248,7 @@ Imports: `mcpunified-whatsapp` (core, safe everywhere) · `mcpunified-whatsapp/u
 - Voice note → video header needs `ffmpeg` on the server and the `sharp` package; without them the action answers with a clear sentence.
 - The audience model carries commerce facts (stores, products, orders, revenue, credits). They are optional: leave them out of `ContactRecord` and hide their filters with `audienceFields` / `triggers`.
 - The team's free-text replies are checked against the 24-hour window on the server with one extra read of the chat per send.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

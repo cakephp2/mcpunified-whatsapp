@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "A complete WhatsApp Business admin for React/Next.js: chats, templates, AI agents per country, campaigns, automations, with Meta's rules built in.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "sideEffects": [
     "*.css"
